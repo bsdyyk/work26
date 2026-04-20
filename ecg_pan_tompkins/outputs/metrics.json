@@ -1,0 +1,38 @@
+{
+  "record_name": "100",
+  "sample_rate_hz": 360,
+  "duration_s": 30.0,
+  "start_s": 0.0,
+  "reference_qrs_count": 37,
+  "detected_qrs_count": 37,
+  "threshold": 114.63490585736128,
+  "mean_hr_bpm": 74.25173039445939,
+  "tp": 37,
+  "fp": 0,
+  "fn": 0,
+  "sensitivity": 1.0,
+  "positive_predictive_value": 1.0,
+  "f1_score": 1.0,
+  "mean_abs_error_ms": 51.87687687687688,
+  "moving_window_samples": 54,
+  "noise_config": {
+    "baseline_amp_mv": 0.12,
+    "baseline_freq_hz": 0.33,
+    "powerline_amp_mv": 0.03,
+    "powerline_freq_hz": 50.0,
+    "emg_noise_std_mv": 0.02
+  },
+  "stm32_input_meta": {
+    "sample_rate_hz": 360,
+    "frame_len": 64,
+    "frame_count": 169,
+    "sample_count": 10800,
+    "input_gain_mv_to_unit": 0.8364780732051245,
+    "input_inverse_gain_unit_to_mv": 1.1954885992029776,
+    "float32_file": "ecg_input_float32.bin",
+    "q15_file": "ecg_input_q15.bin",
+    "stream_file": "ecg_input_stream.bin",
+    "input_packet_payload_bytes": 128,
+    "result_packet_payload_bytes": 326
+  }
+}

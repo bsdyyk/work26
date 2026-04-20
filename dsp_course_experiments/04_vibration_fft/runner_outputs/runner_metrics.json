@@ -1,0 +1,14 @@
+{
+  "mode": "emulate",
+  "accuracy": 1.0,
+  "predicted": [
+    "normal",
+    "normal",
+    "fault",
+    "fault",
+    "normal",
+    "fault",
+    "normal",
+    "fault"
+  ]
+}

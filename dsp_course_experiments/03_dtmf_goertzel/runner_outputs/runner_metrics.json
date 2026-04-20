@@ -1,0 +1,6 @@
+{
+  "mode": "emulate",
+  "target_sequence": "123A456B789C*0#D",
+  "detected_sequence": "123A456B789C*0#D",
+  "accuracy": 1.0
+}

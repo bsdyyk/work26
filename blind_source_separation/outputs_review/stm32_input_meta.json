@@ -1,0 +1,10 @@
+{
+  "sample_rate": 16000,
+  "channel_count": 2,
+  "frame_len": 256,
+  "sample_count_per_channel": 32000,
+  "frame_count": 125,
+  "float32_file": "stm32_input_float32.bin",
+  "q15_file": "stm32_input_q15.bin",
+  "wire_order": "ch1_0,ch2_0,ch1_1,ch2_1,..."
+}

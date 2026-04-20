@@ -1,0 +1,8 @@
+{
+  "fs_hz": 360,
+  "duration_s": 9.997222222222222,
+  "downsample_factor": 4,
+  "rmse": 0.02097062347253386,
+  "snr_reconstruction_db": 24.751284447341703,
+  "correlation": 0.9923849174931711
+}

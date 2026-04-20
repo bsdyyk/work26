@@ -1,0 +1,28 @@
+{
+  "fs_hz": 2048,
+  "frame_len": 1024,
+  "shaft_hz": 30.0,
+  "fault_hz": 120.0,
+  "labels": [
+    "normal",
+    "normal",
+    "fault",
+    "fault",
+    "normal",
+    "fault",
+    "normal",
+    "fault"
+  ],
+  "predicted": [
+    "normal",
+    "normal",
+    "fault",
+    "fault",
+    "normal",
+    "fault",
+    "normal",
+    "fault"
+  ],
+  "accuracy": 1.0,
+  "fault_peak_mae_hz": 0.0
+}

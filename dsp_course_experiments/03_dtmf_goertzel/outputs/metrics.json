@@ -1,0 +1,7 @@
+{
+  "fs_hz": 8000,
+  "tone_len": 320,
+  "target_sequence": "123A456B789C*0#D",
+  "detected_sequence": "123A456B789C*0#D",
+  "accuracy": 1.0
+}

@@ -1,0 +1,27 @@
+{
+  "fs_hz": 16000,
+  "frame_len": 1024,
+  "max_delay_samples": 48,
+  "mae_samples": 0.25,
+  "accuracy_exact": 0.75,
+  "true_delays": [
+    -18,
+    -9,
+    -3,
+    0,
+    5,
+    11,
+    17,
+    24
+  ],
+  "estimated_delays": [
+    -18,
+    -9,
+    -3,
+    0,
+    6,
+    12,
+    17,
+    24
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mode": "emulate",
+  "mae_samples": 0.25,
+  "accuracy_exact": 0.75
+}

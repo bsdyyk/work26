@@ -1,0 +1,8 @@
+{
+  "sample_rate_hz": 360,
+  "frame_len": 64,
+  "frame_count": 169,
+  "sample_count": 10800,
+  "input_gain_mv_to_unit": 0.6227774357850894,
+  "input_inverse_gain_unit_to_mv": 1.605710069985715
+}

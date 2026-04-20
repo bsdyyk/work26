@@ -1,0 +1,13 @@
+{
+  "mode": "emulate",
+  "result_packet_count": 169,
+  "detected_qrs_count": 36,
+  "tp": 36,
+  "fp": 0,
+  "fn": 1,
+  "sensitivity": 0.972972972972973,
+  "positive_predictive_value": 1.0,
+  "f1_score": 0.9863013698630138,
+  "mean_abs_error_ms": 85.7253086419753,
+  "last_reported_hr_bpm": 73.65728759765625
+}

@@ -1,0 +1,66 @@
+{
+  "record_name": "100",
+  "sample_rate_hz": 360,
+  "anc_filter_len": 32,
+  "moving_window_samples": 54,
+  "cmsis_biquad_coeffs": [
+    0.006765413257112544,
+    0.013530826514225089,
+    0.006765413257112544,
+    1.7919338331533654,
+    -0.8412220576077553,
+    1.0,
+    -2.0,
+    1.0,
+    1.9193726170801984,
+    -0.9287446452057326
+  ],
+  "derivative_taps": [
+    -45.0,
+    -90.0,
+    0.0,
+    90.0,
+    45.0
+  ],
+  "snr_noisy_db": 5.139246472228187,
+  "snr_anc_db": 8.989401499856537,
+  "snr_board_db": 10.603927349038493,
+  "baseline_detection": {
+    "tp": 31,
+    "fp": 14,
+    "fn": 6,
+    "sensitivity": 0.8378378378378378,
+    "ppv": 0.6888888888888889,
+    "f1": 0.7560975609756098,
+    "mean_abs_error_ms": 58.06451612903226
+  },
+  "anc_detection": {
+    "tp": 35,
+    "fp": 4,
+    "fn": 2,
+    "sensitivity": 0.9459459459459459,
+    "ppv": 0.8974358974358975,
+    "f1": 0.9210526315789475,
+    "mean_abs_error_ms": 71.34920634920636
+  },
+  "board_detection": {
+    "tp": 36,
+    "fp": 7,
+    "fn": 1,
+    "sensitivity": 0.972972972972973,
+    "ppv": 0.8372093023255814,
+    "f1": 0.9,
+    "mean_abs_error_ms": 57.48456790123456
+  },
+  "baseline_mean_hr_bpm": 135.62911824597097,
+  "anc_mean_hr_bpm": 93.54809261077982,
+  "board_last_hr_bpm": 73.6886978149414,
+  "input_meta": {
+    "sample_rate_hz": 360,
+    "frame_len": 64,
+    "frame_count": 169,
+    "sample_count": 10800,
+    "input_gain_mv_to_unit": 0.6227774357850894,
+    "input_inverse_gain_unit_to_mv": 1.605710069985715
+  }
+}

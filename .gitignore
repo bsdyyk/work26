@@ -1,4 +1,5 @@
 __pycache__/
+.pytest_cache/
 *.pyc
 *.pyo
 *.pyd
@@ -6,5 +7,6 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+.claude/
 Thumbs.db
 Desktop.ini
